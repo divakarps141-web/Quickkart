@@ -14,5 +14,5 @@ function ProductList({ products }) {
     </div>
   );
 }
-
+// Minor update for pull request
 export default ProductList;
